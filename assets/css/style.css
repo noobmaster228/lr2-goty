@@ -1,0 +1,228 @@
+/* Общая гарнитура с локальными файлами для латиницы и кириллицы. */
+@font-face {
+  font-family: 'Roboto Flex';
+  src: url('../fonts/roboto-flex-cyrillic.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-stretch: 25% 151%;
+  font-display: swap;
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Roboto Flex';
+  src: url('../fonts/roboto-flex-latin.woff2') format('woff2');
+  font-weight: 100 1000;
+  font-stretch: 25% 151%;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+:root {
+  color-scheme: dark;
+  --accent: #ffbc79;
+  --margin: 78px;
+  --zoom: 1;
+  background: #07090c;
+  color: #fbfbfd;
+  font-family: 'Roboto Flex', Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+* { box-sizing: border-box }
+body, h1, h2, h3, p { margin: 0 }
+button, a { color: inherit; font: inherit; touch-action: manipulation }
+button { padding: 0; border: 0; background: none; cursor: pointer }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px }
+img, svg { display: block }
+a { text-underline-offset: .17em }
+svg { pointer-events: none }
+::selection { color: #090b10; background: #ffc07d }
+
+/* Режим показа и режим обзора Shower. В каждой секции собственный холст 16:9. */
+.slide { position: relative; overflow: hidden; aspect-ratio: 16 / 9; background: #10141b }
+.page {
+  position: absolute; width: 1440px; height: 810px; inset: 0;
+  transform-origin: 0 0; transform: scale(var(--zoom));
+  isolation: isolate; overflow: hidden; background: #090c11;
+}
+.full { overflow: hidden; background: #030405; height: 100vh; height: 100dvh }
+.full .slide {
+  visibility: hidden; position: absolute; margin: auto; inset: 0;
+  width: min(100vw, 177.77778vh); height: min(56.25vw, 100vh);
+  width: min(100vw, 177.77778dvh); height: min(56.25vw, 100dvh);
+}
+.full .slide.active { visibility: visible }
+.full .list-heading { display: none }
+.full.pointless, .full.pointless * { cursor: none }
+.region { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; top: 0; left: 0; white-space: nowrap }
+.list { padding: 3.6vw; background: #0e1116 }
+.list-heading { max-width: 1800px; margin: 0 auto clamp(16px,2.4vw,36px); display:flex; align-items: baseline; gap: 16px }
+.list-heading h1 { font-size: clamp(26px,3vw,48px); font-weight: 810; letter-spacing: -.04em }
+.list-heading p { color: var(--accent); font-size: clamp(16px,2vw,30px) }
+.list main { display: grid; gap: clamp(18px,2.1vw,38px); grid-template-columns: repeat(auto-fit,minmax(min(445px,100%),1fr)); max-width: 1800px; margin: 0 auto }
+.list .slide { cursor: pointer; box-shadow:0 6px 20px #0005; outline:1px solid #ffffff25 }
+.list .slide:hover, .list .slide.active, .list .slide:focus-visible { outline: 3px solid var(--accent) }
+.list .page { pointer-events: none }
+.list .controls, .list .region { display: none }
+
+/* Вариант 2. Полноэкранный рисунок, затемнение для текста и три грани. */
+.backdrop, .shadow, .facets, .facets i { position: absolute; width: 100%; height: 100%; inset: 0; pointer-events: none }
+.backdrop { object-fit: cover; object-position: var(--focus, 50% 50%); transform: scale(var(--crop,1)); transform-origin: var(--origin,center) }
+.shadow {
+  background:
+    linear-gradient(0deg,#06090dfc 0%, #06090d9e 10%, transparent 28%, transparent 80%, #06090d9c 100%),
+    linear-gradient(90deg, #06090dfa 0%, #090e16ed 23%, #0c111abf 42%, #0c111a14 69%, transparent);
+}
+.facets { color: var(--accent) }
+.facets i:nth-child(1) { background: linear-gradient(45deg,#111622e6,#11172222); clip-path: polygon(0 0,26% 0,66% 100%,0 100%) }
+.facets i:nth-child(2) { background: linear-gradient(180deg,currentColor,transparent); clip-path: polygon(32% 0,38% 0,74% 90%); opacity: .14 }
+.facets i:nth-child(3) { background: linear-gradient(180deg,currentColor,transparent); clip-path: polygon(38% 0,38.16% 0,74.16% 90%,74% 90%); opacity: .86 }
+.edge .facets i:nth-child(1) { background: linear-gradient(-48deg, #090e17cf,#090e170d); clip-path: polygon(0 0,55% 0,38% 100%,0 100%) }
+.edge .facets i:nth-child(2) { clip-path: polygon(55% 0,58% 0,42% 73%); opacity: .18 }
+.edge .facets i:nth-child(3) { clip-path: polygon(58% 0,58.16% 0,39.16% 87%,39% 87%); opacity: .9 }
+.open .facets i:nth-child(1) { clip-path: polygon(77% 100%,100% 59%,100% 100%); background: linear-gradient(29deg,#080b11,#080b110a) }
+.open .facets i:nth-child(2) { clip-path: polygon(73% 100%,100% 52%,100% 60%); background: linear-gradient(200deg,currentColor,transparent 71%); opacity:.19 }
+.open .facets i:nth-child(3) { clip-path: polygon(73% 100%,100% 52%,100% 52.3%,73.17% 100%); background: linear-gradient(-46deg,currentColor,transparent 65%) }
+.right .shadow, .right .facets { transform: scaleX(-1) }
+
+/* Общие поля. Подпись и номер варианта остаются на экране при показе. */
+.masthead, footer {
+  position: absolute; left:var(--margin); right:var(--margin);
+  display: flex; align-items: center; justify-content: space-between;
+}
+.masthead { top: 48px; height: 46px; color: #fff }
+.brand { display:flex; align-items:center; gap:16px; text-transform: uppercase; font-weight: 800; font-size: 19px; letter-spacing: .13em; text-shadow: 0 1px 9px #0008 }
+.brand img { width: 44px; height: 40px }
+.counter { font-size: 19px; letter-spacing: .08em; color: #fff; font-weight: 670; font-variant-numeric: tabular-nums; text-shadow: 0 1px 6px #000a }
+.counter span { font-weight: 440; color: #e2e5e9d9 }
+.cover .counter { display: none }
+footer { bottom: 20px; height: 59px }
+.byline { display: flex; align-items: baseline; gap: 27px; color: #dce1e8; font-size: 17px; font-weight: 435; letter-spacing: .012em }
+.byline span:first-child { font-weight: 620; color: #f5f6f7 }
+.byline span:last-child { color: #f5f6f7 }
+.controls { display: flex; gap: 3px; align-items: center }
+.controls button { display: grid; place-items:center; height:48px; width:48px; color:#e7edf5c9 }
+.controls button:is(:hover,:focus-visible) { color:var(--accent); background:#ffffff0d }
+.controls button[disabled] { opacity:.26; cursor:default; background:none }
+.controls button svg { width: 23px; height:23px; stroke:currentColor; stroke-width:1.75; stroke-linecap:round; stroke-linejoin:round; fill:none }
+.controls button:is([data-action="prev"],[data-action="next"]) svg { width: 32px; height:32px; stroke-width:1.55 }
+.controls [data-action="next"] { color:var(--accent) }
+.controls [data-action="prev"] { margin-left:19px }
+
+/* Титульная страница */
+.cover { --accent: #ffc183; --focus: 61% 50% }
+.cover .shadow {
+  background:linear-gradient(0deg,#070b10fa,transparent 21%),
+    linear-gradient(90deg,#05090fdc, #080c12bb 24%, #1218221a 64%,#080b101a);
+}
+.cover .facets i:first-child { background: linear-gradient(65deg,#0b131cc2,#0e182039); clip-path:polygon(0 0, 18% 0, 61% 100%, 0 100%) }
+.cover .facets i:nth-child(2) { background:linear-gradient(144deg,#ffd19d10 20%,#f4ad692e 58%,transparent 71%); clip-path:polygon(17% 0, 32% 0, 60% 100%); opacity:.82 }
+.cover .facets i:nth-child(3) { clip-path:polygon(23% 0,23.13% 0,66.13% 100%,66% 100%); background:linear-gradient(175deg,transparent 12%,#ffc785aa 70%,transparent 100%); opacity:.78 }
+.cover-copy { position:absolute; left:calc(var(--margin) - 7px); top: 181px }
+.cover-copy h1 {
+  font-size:178px; line-height:.91; text-transform:uppercase; font-weight:890;
+  letter-spacing:.002em; font-variation-settings: 'wdth' 111, 'opsz' 61; color:#f8f6f0;
+}
+.cover-copy h1 span { color:var(--accent) }
+.range { display:flex; gap:24px; align-items:center; margin:53px 0 0 9px; font-size:37px; width:509px; font-weight: 470; letter-spacing:.075em; font-variant-numeric:tabular-nums }
+.range i { height:2px; flex:1; background: #f7c399b3; transform:skewX(-35deg) }
+
+/* Правила голосования */
+.voting { --accent:#8fe5eb; --crop:1.16; --origin:10% 47% }
+.voting .shadow {
+  background:linear-gradient(0deg,#060810 0%,#060810a8 18%,transparent 56%,#03081460 100%),
+   linear-gradient(90deg,#060810 0%,#070b13eb 22%,#070b13b8 38%, transparent 75%);
+}
+.rules-copy { position:absolute; left:var(--margin); top:164px; width:627px }
+.rules-copy h2, .closing-copy h2 { font-size: 83px; font-weight: 835; line-height:.98; letter-spacing:-.016em; font-variation-settings:'wdth' 98,'opsz' 52 }
+.rules-copy p,.game-copy p,.closing-copy p { font-size:29px; line-height:1.35; color:#f0f3f6; font-weight:415; letter-spacing:.001em; text-wrap:pretty; font-variation-settings:'opsz' 25; text-shadow: 0 2px 6px #0005 }
+.rules-copy p { margin-top:31px; max-width:600px }
+.ratio { margin-top: 37px; display:flex; gap:82px }
+.ratio>div { display:flex; flex-direction:column; gap:7px; font-size:26px }
+.ratio strong { font-size:102px; letter-spacing:-.012em; font-weight:805; line-height:1; color:var(--accent) }
+.ratio strong span { font-size: .64em; margin-left: 4px }
+.ratio>div:nth-child(2) strong { color: #fff }
+
+/* Слайды о победителях. Год, студия и жанр объединены в одну строку. */
+.game-copy { position:absolute; width: 660px; left:var(--margin); top:50%; transform:translateY(-49%) }
+.right .game-copy { left:auto; right:var(--margin); width:590px }
+.year-line { display:flex; align-items:center; gap:30px }
+.year-line time { font-size: 88px; line-height:1; font-weight:740; letter-spacing:-.008em; color:var(--accent); font-variation-settings:'wdth' 84, 'opsz' 75 }
+.credits { display:grid; border-left: 1px solid #ffffff63; padding: 1px 0 1px 26px; font-size:22px; line-height:1.28; gap:3px; letter-spacing:.005em }
+.credits b { font-weight:655 }
+.credits span { font-size:21px; color:#e4e6ed; font-weight:390 }
+.game-copy h2 {
+  margin: 37px 0 31px -3px;
+  font-size:var(--title); font-weight:875; letter-spacing:.001em; line-height:.98;
+  font-variation-settings: 'wdth' 81, 'opsz' 62;
+  text-wrap: balance; text-transform:uppercase; color: #fffdf9;
+}
+.game-copy h2 span { display:block; font-size: .79em; font-weight: 720; line-height: 1.09; letter-spacing:0; margin-top:3px }
+.game-copy p { width: 596px; max-width: 100% }
+/* Положение фотографии зависит от того, где находится герой. */
+#year-2017 { --crop: 1.10; --origin: 75% 45% }
+#year-2017 .shadow {
+  background:linear-gradient(0deg,#06090d 0%,#06090d66 13%, transparent 36%,transparent 77%,#02070b99 100%),
+    linear-gradient(90deg, #090e16 0%,#0a111b 38%, #0c151efa 44%, #0c151e7d 56%, #0c151e00 73%);
+}
+#year-2017 .facets i:nth-child(1) { background:linear-gradient(-40deg,#102235fa,#1823327a) }
+#year-2017 h2 span { font-size:1.04em }
+#year-2018 { --crop:1.17; --origin: 31% 26% }
+#year-2019 { --crop:1.26; --origin: 0 35% }
+#year-2019 h2 span { font-size:.64em }
+#year-2020 { --focus: 58% 50% }
+#year-2021 { --focus: 21% 50% }
+#year-2022 { --crop:1.06; --origin:15% 50% }
+#year-2022 .shadow {
+  background:linear-gradient(0deg,#06090dfc 0%,#0707096e 14%,transparent 33%,transparent 77%,#06090dbf 100%),
+  linear-gradient(90deg,#090e19fc 0%, #091017ef 25%, #0d131ac9 44%,transparent 67%);
+}
+#year-2023 { --crop:1.04; --origin: 53% 35% }
+#year-2024 { --focus:66% 45% }
+#year-2025 { --crop:1.18; --origin: 8% 50% }
+#year-2026 { --focus: 68% 50% }
+#year-2026 .game-copy { width:700px }
+
+/* Список позволяет вернуться к любому из десяти примеров. */
+.winners { --accent:#ffc383 }
+.winners .shadow { background:linear-gradient(0deg,#080b12fa 0%,#080b1288 63%,#080b1211),linear-gradient(90deg,#060910d9 0%,#070b13ad 54%,#070b1370) }
+.winners .facets { opacity: .48 }
+.closing-copy { position:absolute; inset:148px var(--margin) auto }
+.closing-copy h2 { font-size: 76px }
+.closing-copy p { width: 1000px; margin-top: 21px; font-size:27px }
+.archive {
+  display:grid; grid-template-columns: repeat(2,1fr); column-gap: 66px;
+  grid-template-rows: repeat(5,68px); grid-auto-flow:column; margin-top:45px;
+}
+.archive a {
+  display:flex; align-items:center; gap: 30px; border-top: 1px solid #ffffff35;
+  color:#f8f6f1; font-size:26px; font-weight:575; text-decoration:none; letter-spacing:-.018em;
+  font-variation-settings:'wdth' 96,'opsz' 24;
+}
+.archive a time { font-size: 24px; font-weight:600; color:#acb6c4; letter-spacing:.01em; font-variant-numeric:tabular-nums }
+.archive a.double, .archive a.double time { color:var(--accent) }
+.archive a:hover, .archive a:focus-visible { background:#fff1; color:#fff }
+.archive a:hover span, .archive a:focus-visible span { text-decoration:underline; text-underline-offset:5px }
+.archive a > * { pointer-events:none }
+
+/* Заметки открываются только по запросу докладчика. */
+dialog {
+  margin:auto; padding:clamp(22px,4vw,48px); border:1px solid #ffffff47;
+  width: min(91vw,760px); max-height: 85dvh; color:#faf9f7;
+  background:#10151d; box-shadow:0 12px 64px #010410aa; scroll-behavior:smooth;
+}
+dialog::backdrop { background:#04070bc4; backdrop-filter:blur(8px) }
+dialog #close { position:absolute; right:11px; top:10px; height:40px; width:40px; font-size:32px; line-height:1 }
+dialog h2 { font-size:clamp(24px,3.8vw,40px); line-height:1.05; max-width:95%; letter-spacing:-.02em }
+dialog h3 { margin-top:24px; font-size:20px }
+dialog p { font-size:clamp(17px,2.1vw,22px); line-height:1.5; margin-top:22px }
+dialog ul { padding-left:20px; margin:9px 0 0; font-size:17px; line-height:1.65 }
+dialog a { color:#bcd8ff }
+dialog a:hover, dialog button:hover { color:var(--accent) }
+@media print {
+  @page { size: 15in 8.4375in; margin:0 }
+  * { print-color-adjust: exact; -webkit-print-color-adjust:exact }
+  body.shower { height:auto; overflow:visible; padding:0; margin:0 }
+  .shower main { display:block; width:1440px }
+  .shower .slide { display:block; position:relative; inset:auto; margin:0; visibility:visible; width:1440px; height:810px; break-after:page; outline:0; box-shadow:none }
+  .shower .slide:last-child { break-after:auto }
+  .shower .page { transform:none }
+  .shower .controls, .shower .list-heading, .shower dialog, .shower .region { display:none }
+}

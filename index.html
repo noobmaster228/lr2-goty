@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090c11">
+  <meta name="description" content="Победители The Game Awards с 2017 по 2026 год. Десять игр и десять примеров игрового дизайна.">
+  <title>Игры года 2017–2026. The Game Awards</title>
+  <link rel="icon" href="assets/img/tga.svg">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/vendor/shower.js"></script>
+  <script defer src="assets/js/presentation.js"></script>
+</head>
+<body class="shower full">
+  <!-- Общая подпись и управление. Скрипт вставляет копию в каждый слайд. -->
+  <template id="chrome">
+    <header class="masthead">
+      <div class="brand"><img src="assets/img/tga.svg" alt=""><span>The Game Awards</span></div>
+      <span class="counter"></span>
+    </header>
+    <footer>
+      <div class="byline">
+        <span>Магидов Магомед Юсупович</span>
+        <span>ИУ3-31М</span>
+        <span>mago0577med@mail.ru</span>
+        <span>Вариант №2</span>
+      </div>
+      <div class="controls" role="group" aria-label="Управление презентацией">
+        <button type="button" data-action="notes" aria-label="Заметки и источники" title="Заметки и источники (M)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16v13L15.5 21H4z M15 20v-4h5 M8 8h8 M8 12h6"/></svg>
+        </button>
+        <button type="button" data-action="grid" aria-label="Обзор слайдов" title="Обзор слайдов (Esc)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z"/></svg>
+        </button>
+        <button type="button" data-action="fullscreen" aria-label="Полный экран" title="Полный экран (F)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5 M15 4h5v5 M4 15v5h5 M20 15v5h-5"/></svg>
+        </button>
+        <button type="button" data-action="prev" aria-label="Предыдущий слайд" title="Назад (←)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>
+        </button>
+        <button type="button" data-action="next" aria-label="Следующий слайд" title="Вперёд (→)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+        </button>
+      </div>
+    </footer>
+  </template>
+  <header class="list-heading"><h1>Игры года</h1><p>2017–2026</p></header>
+  <main>
+
+    <!-- Слайд 1. cover -->
+    <section class="slide cover" id="cover">
+      <div class="page">
+        <img class="backdrop" src="assets/img/cover.png" alt="Крылатая статуэтка The Game Awards в золотом свете" fetchpriority="high">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="cover-copy">
+          <h1>Игры <br><span>года</span></h1>
+          <div class="range" aria-label="С 2017 по 2026 год"><time>2017</time><i></i><time>2026</time></div>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>За&nbsp;десять лет на&nbsp;The Game Awards побеждали очень разные игры. Я выбрал для&nbsp;каждой одну ситуацию, которая хорошо показывает, что&nbsp;в ней делает игрок. Начнём со&nbsp;способа взлететь с&nbsp;ровного места и&nbsp;закончим прогулкой по&nbsp;Вайс-Сити.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind" target="_blank" rel="noopener noreferrer">Архив премии The Game Awards</a></li>
+          <li><a href="https://thegameawards.com/winners/game-of-the-year" target="_blank" rel="noopener noreferrer">Результаты The Game Awards 2026</a></li>
+          <li><a href="https://assets.thegameawards.com/2026/07/2fb40f3a-small_logo.svg" target="_blank" rel="noopener noreferrer">Знак премии The Game Awards</a></li>
+          <li><a href="https://assets.thegameawards.com/2026/07/282e0997-tga_22_web_hero_16x9_v2-4.png" target="_blank" rel="noopener noreferrer">Иллюстрация. The Game Awards</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 2. voting -->
+    <section class="slide voting edge" id="voting">
+      <div class="page">
+        <img class="backdrop" src="assets/img/voting.jpg" alt="Зрители и освещённая сцена на церемонии The Game Awards 2018">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="rules-copy">
+          <h2>Кто выбирает <br>игру года?</h2>
+          <p>В номинации Game of the Year учитывают голоса международного жюри и&nbsp;игроков.</p>
+          <div class="ratio">
+            <div><strong>90<span>%</span></strong><span>Жюри</span></div>
+            <div><strong>10<span>%</span></strong><span>Игроки</span></div>
+          </div>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Проценты на&nbsp;слайде показывают вес голосов, а&nbsp;не количество участников. Зрители голосуют за&nbsp;номинантов на&nbsp;сайте премии. У&nbsp;The Game Awards есть и&nbsp;отдельная награда Players’ Voice, где победителя определяют сами игроки. Здесь мы рассматриваем основную номинацию.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/faq" target="_blank" rel="noopener noreferrer">Правила голосования The Game Awards</a></li>
+          <li><a href="https://thegameawards.com/winners/game-of-the-year" target="_blank" rel="noopener noreferrer">Результаты The Game Awards 2026</a></li>
+          <li><a href="https://assets.thegameawards.com/2026/07/4f1cd7ae-2018-youtube-overlay.jpg" target="_blank" rel="noopener noreferrer">Иллюстрация. The Game Awards 2018</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 3. year-2017 -->
+    <section class="slide game right facet" id="year-2017" style="--accent:#f6c66e; --title:54px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2017.jpg" alt="Линк на краю скалы смотрит на Хайрул">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2017">2017</time>
+            <div class="credits"><b>Nintendo EPD</b><span>Приключение</span></div>
+          </div>
+          <h2>The Legend of Zelda: <span>Breath of the Wild</span></h2>
+          <p>Линк поджигает траву и&nbsp;раскрывает планер. Поток горячего воздуха поднимает его над&nbsp;землёй и&nbsp;помогает перелететь через препятствие.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Обычно для&nbsp;прыжка с&nbsp;планером нужна высокая точка. В&nbsp;Breath of the Wild игрок может сам создать восходящий поток прямо на&nbsp;равнине. Так две знакомые механики, огонь и&nbsp;полёт, вместе открывают новый маршрут.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/watch?v=9ZrupMmjDi0" target="_blank" rel="noopener noreferrer">Церемония The Game Awards 2017, вручение награды</a></li>
+          <li><a href="https://www.gamesradar.com/zelda-breath-of-the-wild-tips/" target="_blank" rel="noopener noreferrer">Как создать восходящий поток в Breath of the Wild, GamesRadar+</a></li>
+          <li><a href="https://www.nintendo.com/eu/media/images/08_content_images/games_6/nintendo_switch_7/nswitch_thelegendofzeldabreathofthewild/NSwitch_TheLegendOfZeldaBreathOfTheWild_wp_desktop_01.jpg" target="_blank" rel="noopener noreferrer">Иллюстрация. Nintendo</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 4. year-2018 -->
+    <section class="slide game left edge" id="year-2018" style="--accent:#a6e2fc; --title:99px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2018.jpg" alt="Кратос с топором «Левиафан» у дерева с золотым отпечатком ладони">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2018">2018</time>
+            <div class="credits"><b>Santa Monica Studio</b><span>Приключенческий экшен</span></div>
+          </div>
+          <h2>God of War</h2>
+          <p>Кратос замораживает врага броском топора. Затем можно сменить позицию и&nbsp;отозвать «Левиафан», чтобы на&nbsp;обратном пути задеть второго противника.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Игрок решает, когда вернуть «Левиафан». Пока топор сковывает одного врага, Кратос может драться с&nbsp;остальными голыми руками. А&nbsp;если зайти за&nbsp;спину противнику, обратный полёт топора превращается во&nbsp;вторую атаку.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2018" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2018</a></li>
+          <li><a href="https://blog.playstation.com/2018/03/19/god-of-war-first-hands-on-report/" target="_blank" rel="noopener noreferrer">Первые впечатления от God of War, PlayStation Blog</a></li>
+          <li><a href="https://blog.playstation.com/?p=201138" target="_blank" rel="noopener noreferrer">Замораживающий бросок, PlayStation Blog</a></li>
+          <li><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/ss_6eccc970b5de2943546d93d319be1b5c0618f21b.1920x1080.jpg?t=1763059412" target="_blank" rel="noopener noreferrer">Иллюстрация. Santa Monica Studio, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 5. year-2019 -->
+    <section class="slide game left facet" id="year-2019" style="--accent:#ff9962; --title:99px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2019.jpg" alt="Волк в поединке среди красных кленовых листьев">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2019">2019</time>
+            <div class="credits"><b>FromSoftware</b><span>Экшен</span></div>
+          </div>
+          <h2>Sekiro: <span>Shadows Die Twice</span></h2>
+          <p>Волк в&nbsp;последний момент отражает удары и&nbsp;выводит врага из&nbsp;равновесия. Теперь можно нанести смертельный удар, даже если у&nbsp;врага ещё много здоровья.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>В&nbsp;этой дуэли важно следить за&nbsp;шкалой концентрации противника. Серия точных отражений позволяет закончить схватку, даже когда у&nbsp;врага ещё осталось здоровье. Поэтому выгодно держаться рядом и&nbsp;чувствовать ритм ударов.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2019" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2019</a></li>
+          <li><a href="https://support.activision.com/content/atvi/support/web/en/sekiro/articles/sekiro-shadows-die-twice-game-mechanics.html" target="_blank" rel="noopener noreferrer">Боевая система Sekiro, Activision</a></li>
+          <li><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.1920x1080.jpg?t=1762888662" target="_blank" rel="noopener noreferrer">Иллюстрация. FromSoftware, Activision, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 6. year-2020 -->
+    <section class="slide game left open" id="year-2020" style="--accent:#87d7cb; --title:89px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2020.jpg" alt="Элли в тёмном лесу">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2020">2020</time>
+            <div class="credits"><b>Naughty Dog</b><span>Приключенческий экшен</span></div>
+          </div>
+          <h2>The Last of Us <span>Part II</span></h2>
+          <p>В&nbsp;высокой траве Элли может скрыться от&nbsp;патруля, но&nbsp;собаки идут за&nbsp;ней по&nbsp;запаху. В&nbsp;режиме прослушивания игрок видит её&nbsp;след и&nbsp;решает, куда двигаться дальше.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Если спрятаться в&nbsp;траве и&nbsp;просто переждать патруль, собака всё равно может найти Элли. След показывает, каким путём к&nbsp;ней движется опасность. Приходится заранее искать следующий выход из&nbsp;укрытия.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2020" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2020</a></li>
+          <li><a href="https://blog.playstation.com/archive/2019/09/26/hands-on-with-the-last-of-us-part-ii-new-gameplay-details-revealed/" target="_blank" rel="noopener noreferrer">Скрытность и поведение собак, PlayStation Blog</a></li>
+          <li><a href="https://gmedia.playstation.com/is/image/SIEPDC/the-last-of-us-part-ii-desktop-banner-02-en-13nov20?$2400px$" target="_blank" rel="noopener noreferrer">Иллюстрация. Naughty Dog, PlayStation</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 7. year-2021 -->
+    <section class="slide game left edge" id="year-2021" style="--accent:#ffd166; --title:93px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2021.jpg" alt="Коди и Мэй летят над мастерской среди игрушек и инструментов">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2021">2021</time>
+            <div class="credits"><b>Hazelight Studios</b><span>Кооперативный платформер</span></div>
+          </div>
+          <h2>It Takes Two</h2>
+          <p>Коди бросает гвозди в&nbsp;стену. Мэй цепляется за&nbsp;них молотком и&nbsp;раскачивается над&nbsp;пропастью. Один игрок прокладывает путь, а&nbsp;второй по&nbsp;нему прыгает.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>В&nbsp;мастерской у&nbsp;каждого из&nbsp;двух игроков свой инструмент. Коди выбирает, куда бросить гвоздь, а&nbsp;Мэй рассчитывает момент прыжка. Стоит одному из&nbsp;них поторопиться, и&nbsp;напарник останется без опоры.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2021" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2021</a></li>
+          <li><a href="https://www.ittakestwo.wiki/guide/it-takes-two-walkthrough" target="_blank" rel="noopener noreferrer">Как пройти главу The Shed, It Takes Two Wiki</a></li>
+          <li><a href="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1426210/library_hero.jpg" target="_blank" rel="noopener noreferrer">Иллюстрация. Hazelight Studios, Electronic Arts, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 8. year-2022 -->
+    <section class="slide game right edge" id="year-2022" style="--accent:#e3c682; --title:99px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2022.jpg" alt="Всадник смотрит на Древо Эрд из Замогилья">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2022">2022</time>
+            <div class="credits"><b>FromSoftware</b><span>Ролевой экшен</span></div>
+          </div>
+          <h2>Elden Ring</h2>
+          <p>В&nbsp;начале пути игрок встречает Стража Древа. Можно сразиться с&nbsp;ним сразу или&nbsp;обойти его, исследовать Замогилье и&nbsp;вернуться с&nbsp;новым оружием.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Страж Древа хорошо показывает, как открытый мир меняет сложность. Проиграв бой в&nbsp;самом начале, можно пойти в&nbsp;другую сторону. Исследование мира даёт игроку возможность подготовиться к&nbsp;следующей встрече.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2022" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2022</a></li>
+          <li><a href="https://en.bandainamcoent.eu/elden-ring/news/elden-ring-early-game-tips" target="_blank" rel="noopener noreferrer">Рекомендации для начала игры, Bandai Namco</a></li>
+          <li><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.1920x1080.jpg?t=1790290043" target="_blank" rel="noopener noreferrer">Иллюстрация. FromSoftware, Bandai Namco, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 9. year-2023 -->
+    <section class="slide game left open" id="year-2023" style="--accent:#efb679; --title:84px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2023.jpg" alt="Шэдоухарт с освещённым огнём артефактом в руках">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2023">2023</time>
+            <div class="credits"><b>Larian Studios</b><span>Ролевая игра</span></div>
+          </div>
+          <h2>Baldur’s Gate 3</h2>
+          <p>У&nbsp;входа в&nbsp;лагерь гоблинов отряд останавливает стража. С&nbsp;ней можно договориться, а&nbsp;если раньше вы&nbsp;спасли гоблиншу Саззу, она сама за&nbsp;вас поручится.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Одна и&nbsp;та же&nbsp;сцена меняется из-за решения, которое игрок принял раньше, ещё в&nbsp;Изумрудной роще. Есть и&nbsp;третий путь. Если герой выдаёт себя за&nbsp;дроу, стража пропускает его без проверки.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2023" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2023</a></li>
+          <li><a href="https://bg3.wiki/wiki/Goblin_Camp" target="_blank" rel="noopener noreferrer">Варианты входа в лагерь гоблинов, BG3 Wiki</a></li>
+          <li><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/ss_b6a6ee6e046426d08ceea7a4506a1b5f44181543.1920x1080.jpg?t=1797422384" target="_blank" rel="noopener noreferrer">Иллюстрация. Larian Studios, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 10. year-2024 -->
+    <section class="slide game left facet" id="year-2024" style="--accent:#66dfff; --title:103px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2024.jpg" alt="Робот Астро летит в космосе в окружении других ботов">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2024">2024</time>
+            <div class="credits"><b>Team Asobi</b><span>Платформер</span></div>
+          </div>
+          <h2>Astro Bot</h2>
+          <p>Пружинные перчатки в&nbsp;виде лягушек позволяют Астро бить врагов издалека. Ими же&nbsp;можно зацепиться за&nbsp;перекладину и&nbsp;перелететь через пропасть.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Здесь один и&nbsp;тот же&nbsp;предмет по-разному работает в&nbsp;бою и&nbsp;при перемещении. На&nbsp;ровной площадке важна дальность удара, а&nbsp;перед пропастью игроку нужно выбрать момент, когда отпустить перекладину.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2024" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2024</a></li>
+          <li><a href="https://blog.playstation.com/2024/05/30/astro-bot-arrives-on-ps5-september-6/" target="_blank" rel="noopener noreferrer">Способности Астро, PlayStation Blog</a></li>
+          <li><a href="https://www.playstation.com/en-us/games/astro-bot/" target="_blank" rel="noopener noreferrer">Официальная страница Astro Bot</a></li>
+          <li><a href="https://gmedia.playstation.com/is/image/SIEPDC/astro-bot-hero-desktop-01-en-23may24?$2400px$" target="_blank" rel="noopener noreferrer">Иллюстрация. Team Asobi, PlayStation</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 11. year-2025 -->
+    <section class="slide game left edge" id="year-2025" style="--accent:#ffb396; --title:85px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2025.jpg" alt="Участник экспедиции атакует огромного противника в прыжке">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2025">2025</time>
+            <div class="credits"><b>Sandfall Interactive</b><span>Пошаговая ролевая игра</span></div>
+          </div>
+          <h2>Clair Obscur: <span>Expedition 33</span></h2>
+          <p>В&nbsp;свой ход игрок может спокойно выбрать приём. В&nbsp;ход противника приходится ловить ритм ударов. Если отразить всю серию, герой ответит контратакой.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>Уклониться проще, чем точно парировать удар. Но&nbsp;игрок, который запомнил всю серию атак, может рискнуть и&nbsp;нанести ответный удар прямо во&nbsp;время чужого хода. Это меняет привычное ожидание в&nbsp;пошаговом бою.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://thegameawards.com/rewind/year-2025" target="_blank" rel="noopener noreferrer">Победители The Game Awards 2025</a></li>
+          <li><a href="https://blog.playstation.com/2024/07/29/clair-obscur-expedition-33-devs-discuss-classic-turn-based-rpg-inspiration-and-real-time-mechanics/" target="_blank" rel="noopener noreferrer">Разработчики о пошаговом бое в реальном времени, PlayStation Blog</a></li>
+          <li><a href="https://blog.playstation.com/?p=395324" target="_blank" rel="noopener noreferrer">Парирование в регионе «Летучие воды», PlayStation Blog</a></li>
+          <li><a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_8439c07d7b1f2fcfc6449db5f051f8d0867f4785.1920x1080.jpg?t=1797521634" target="_blank" rel="noopener noreferrer">Иллюстрация. Sandfall Interactive, Kepler Interactive, Steam</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 12. year-2026 -->
+    <section class="slide game left open" id="year-2026" style="--accent:#ffadc4; --title:64px">
+      <div class="page">
+        <img class="backdrop" src="assets/img/year-2026.jpg" alt="Люсия и Джейсон на фоне пальм и закатного неба Вайс-Сити">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="game-copy">
+          <div class="year-line">
+            <time datetime="2026">2026</time>
+            <div class="credits"><b>Rockstar Games</b><span>Экшен в открытом мире</span></div>
+          </div>
+          <h2>Grand Theft Auto VI</h2>
+          <p>Между ограблениями Джейсон и&nbsp;Люсия могут вместе гулять по&nbsp;Вайс-Сити. Чтобы они шли за&nbsp;руку, игроку нужно удерживать кнопку.</p>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>В&nbsp;интервью Роб Нельсон из&nbsp;Rockstar объяснил, как разработчики показывают отношения героев вне сюжетных сцен. Можно приготовить кофе для&nbsp;второго персонажа или&nbsp;вместе посмотреть телевизор. Даже жест с&nbsp;рукой зависит от&nbsp;того, как долго игрок держит кнопку.</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/watch?v=A5RCZHIkXuM" target="_blank" rel="noopener noreferrer">Вручение награды The Game Awards 2026</a></li>
+          <li><a href="https://www.theverge.com/entertainment/1035806/grand-theft-auto-6-rob-nelson-interview" target="_blank" rel="noopener noreferrer">Интервью с Робом Нельсоном из Rockstar Games, The Verge</a></li>
+          <li><a href="https://thegameawards.com/winners/game-of-the-year" target="_blank" rel="noopener noreferrer">Результаты The Game Awards 2026</a></li>
+          <li><a href="https://gmedia.playstation.com/is/image/SIEPDC/Grand-Theft-Auto-VI-pre-order-hero-desktop-03-19jun25$en?$2400px$" target="_blank" rel="noopener noreferrer">Иллюстрация. Rockstar Games, PlayStation</a></li>
+        </ul>
+      </template>
+    </section>
+
+    <!-- Слайд 13. winners -->
+    <section class="slide winners" id="winners">
+      <div class="page">
+        <img class="backdrop" src="assets/img/winners.jpg" alt="Статуэтка The Game Awards с подсветкой золотого цвета">
+        <div class="shadow" aria-hidden="true"></div>
+        <div class="facets" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="closing-copy">
+          <h2>Победители десятилетия</h2>
+          <p>Только одна студия победила дважды. FromSoftware получила награду за&nbsp;Sekiro в&nbsp;2019 году и&nbsp;за&nbsp;Elden Ring в&nbsp;2022-м.</p>
+          <nav class="archive" aria-label="Перейти к победителю по году">
+            <a href="#year-2017"><time>2017</time><span>The Legend of Zelda: Breath of the Wild</span></a>
+            <a href="#year-2018"><time>2018</time><span>God of War</span></a>
+            <a href="#year-2019" class="double"><time>2019</time><span>Sekiro: Shadows Die Twice</span></a>
+            <a href="#year-2020"><time>2020</time><span>The Last of Us Part II</span></a>
+            <a href="#year-2021"><time>2021</time><span>It Takes Two</span></a>
+            <a href="#year-2022" class="double"><time>2022</time><span>Elden Ring</span></a>
+            <a href="#year-2023"><time>2023</time><span>Baldur’s Gate 3</span></a>
+            <a href="#year-2024"><time>2024</time><span>Astro Bot</span></a>
+            <a href="#year-2025"><time>2025</time><span>Clair Obscur: Expedition 33</span></a>
+            <a href="#year-2026"><time>2026</time><span>Grand Theft Auto VI</span></a>
+          </nav>
+        </div>
+      </div>
+      <template class="speaker">
+        <p>У&nbsp;одной и&nbsp;той же&nbsp;студии получились два разных ответа на&nbsp;вопрос о&nbsp;сложности. В&nbsp;Sekiro игрок учится отражать удары, а&nbsp;в Elden Ring может отложить встречу с&nbsp;сильным врагом и&nbsp;продолжить исследование. Какой из&nbsp;этих подходов вам ближе?</p>
+        <h3>Источники</h3>
+        <ul>
+          <li><a href="https://www.youtube.com/watch?v=9ZrupMmjDi0" target="_blank" rel="noopener noreferrer">Церемония The Game Awards 2017, вручение награды</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2018" target="_blank" rel="noopener noreferrer">The Game Awards 2018</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2019" target="_blank" rel="noopener noreferrer">The Game Awards 2019</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2020" target="_blank" rel="noopener noreferrer">The Game Awards 2020</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2021" target="_blank" rel="noopener noreferrer">The Game Awards 2021</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2022" target="_blank" rel="noopener noreferrer">The Game Awards 2022</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2023" target="_blank" rel="noopener noreferrer">The Game Awards 2023</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2024" target="_blank" rel="noopener noreferrer">The Game Awards 2024</a></li>
+          <li><a href="https://thegameawards.com/rewind/year-2025" target="_blank" rel="noopener noreferrer">The Game Awards 2025</a></li>
+          <li><a href="https://www.youtube.com/watch?v=A5RCZHIkXuM" target="_blank" rel="noopener noreferrer">Вручение награды The Game Awards 2026</a></li>
+          <li><a href="https://assets.thegameawards.com/2026/07/04c523da-rewind2023-scaled-1.jpg" target="_blank" rel="noopener noreferrer">Иллюстрация. The Game Awards 2023</a></li>
+        </ul>
+      </template>
+    </section>
+
+  </main>
+  <dialog id="notes" aria-labelledby="notes-title">
+    <button id="close" type="button" aria-label="Закрыть" autofocus>×</button>
+    <h2 id="notes-title"></h2>
+    <div id="notes-body"></div>
+  </dialog>
+  <noscript>Для показа слайдов включите JavaScript в браузере.</noscript>
+</body>
+</html>
